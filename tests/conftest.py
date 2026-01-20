@@ -1,8 +1,8 @@
 import pytest
 import allure
 import requests
-import API
-from API import Endpoints, ResponseCode
+
+from Point.data import Endpoints, ResponseCode
 from helpers.helpers import User
 
 

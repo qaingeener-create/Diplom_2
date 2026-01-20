@@ -1,8 +1,8 @@
 import allure
 import pytest
 import requests
-import API
-from API import Endpoints, ResponseCode, ResponseMessages
+
+from Point.data import Endpoints, ResponseCode, ResponseMessages
 from tests.conftest import User
 
 class TestLoginUser:

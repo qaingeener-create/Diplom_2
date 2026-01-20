@@ -1,9 +1,9 @@
 import pytest
 import allure
 import requests
-import API
+
 from helpers.helpers import User
-from API import ResponseCode, ResponseMessages, Endpoints
+from Point.data import ResponseCode, ResponseMessages, Endpoints
 
 
 class TestCreatingUser:
