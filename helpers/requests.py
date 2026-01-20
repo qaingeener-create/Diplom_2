@@ -1,5 +1,6 @@
 import requests
-from data.data import Endpoints
+import API
+from API import Endpoints
 
 
 def creating_new_user(payload):

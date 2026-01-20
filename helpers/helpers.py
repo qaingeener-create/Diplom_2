@@ -1,5 +1,6 @@
 from faker import Faker
-from data.data import ResponseCode, ResponseMessages
+import API
+from API import ResponseCode, ResponseMessages
 
 class User:
     @staticmethod
